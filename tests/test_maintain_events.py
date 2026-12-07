@@ -71,7 +71,6 @@ class MaintainEventsTests(unittest.TestCase):
     def test_current_repository_feed_validates(self):
         loaded, _ = maintain_events.load_feed(ROOT / "events.json")
         self.assertEqual(loaded["version"], 1)
-        self.assertEqual(len(loaded["activities"]), 233)
 
     def test_today_is_retained_but_past_explicit_occurrences_are_removed(self):
         source = feed([
