@@ -1,41 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-26T14:55:34Z",
+  "updatedAt": "2026-12-07T18:18:00Z",
   "activities": [
-    {
-      "id": "choose_christmas_tree",
-      "activityId": "christmas_tree",
-      "activityName": "Choose your own Culloden Christmas Tree",
-      "description": null,
-      "venueName": "Culloden Battlefield",
-      "minimumPrice": 5.0,
-      "maximumPrice": 5.0,
-      "activityLink": "https://www.eventbrite.co.uk/e/choose-your-own-culloden-christmas-tree-tickets-1993684944337?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [],
-      "ageSuitability": "allAges",
-      "categories": [
-        5,
-        10
-      ],
-      "tags": [
-        "outdoors",
-        "family-friendly",
-        "all-ages",
-        "seasonal",
-        "christmas",
-        "major-holiday"
-      ],
-      "timeOptions": [
-        {
-          "id": "christmas-tree-291126-1000",
-          "date": "2026-11-29",
-          "startTime": "10:00",
-          "durationMinutes": null
-        }
-      ],
-      "recurrenceRules": []
-    },
     {
       "id": "festive_afternoon_tea_castle_fraser",
       "activityId": "festive_afternoon_tea",
@@ -64,54 +30,6 @@
         "major-holiday"
       ],
       "timeOptions": [
-        {
-          "id": "festive-tea-281126-1400",
-          "date": "2026-11-28",
-          "startTime": "14:00",
-          "durationMinutes": 60
-        },
-        {
-          "id": "festive-tea-281126-1500",
-          "date": "2026-11-28",
-          "startTime": "15:00",
-          "durationMinutes": 60
-        },
-        {
-          "id": "festive-tea-291126-1400",
-          "date": "2026-11-29",
-          "startTime": "14:00",
-          "durationMinutes": 60
-        },
-        {
-          "id": "festive-tea-291126-1500",
-          "date": "2026-11-29",
-          "startTime": "15:00",
-          "durationMinutes": 60
-        },
-        {
-          "id": "festive-tea-051226-1400",
-          "date": "2026-12-05",
-          "startTime": "14:00",
-          "durationMinutes": 60
-        },
-        {
-          "id": "festive-tea-051226-1500",
-          "date": "2026-12-05",
-          "startTime": "15:00",
-          "durationMinutes": 60
-        },
-        {
-          "id": "festive-tea-061226-1400",
-          "date": "2026-12-06",
-          "startTime": "14:00",
-          "durationMinutes": 60
-        },
-        {
-          "id": "festive-tea-061226-1500",
-          "date": "2026-12-06",
-          "startTime": "15:00",
-          "durationMinutes": 60
-        },
         {
           "id": "festive-tea-121226-1400",
           "date": "2026-12-12",
@@ -164,134 +82,6 @@
       "recurrenceRules": []
     },
     {
-      "id": "christmas_party_village_hotel",
-      "activityId": "christmas_party_village_hotel",
-      "activityName": "Christmas Party",
-      "description": "A festive party night with a three-course meal, live singer, dancers and a DJ playing party classics and Christmas favourites.",
-      "venueName": "Village Hotel Aberdeen",
-      "minimumPrice": 43.49,
-      "maximumPrice": 43.49,
-      "activityLink": "https://www.eventbrite.co.uk/e/christmas-party-night-with-live-singer-dancers-at-village-aberdeen-tickets-1992409453309?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [],
-      "ageSuitability": "adultsOnly",
-      "categories": [
-        2,
-        4,
-        9,
-        10
-      ],
-      "tags": [
-        "food-drink",
-        "nightlife",
-        "social",
-        "live-event",
-        "adult",
-        "indoor",
-        "seasonal",
-        "christmas",
-        "major-holiday"
-      ],
-      "timeOptions": [
-        {
-          "id": "christmas-party-village-031226-1900",
-          "date": "2026-12-03",
-          "startTime": "19:00",
-          "durationMinutes": 360
-        }
-      ],
-      "recurrenceRules": []
-    },
-    {
-      "id": "dave_arcari_andres_roots_cellar",
-      "activityId": "dave_arcari_andres_roots_cellar",
-      "activityName": "Dave Arcari & Andres Roots: The Cellar",
-      "description": "An intimate live roots and alternative blues show featuring Scottish troubadour Dave Arcari with special guest Andres Roots.",
-      "venueName": "Noose & Monkey",
-      "minimumPrice": 15.0,
-      "maximumPrice": 15.0,
-      "activityLink": "https://www.eventbrite.co.uk/e/dave-arcari-wsg-andres-roots-the-cellar-noose-monkey-aberdeen-tickets-1998790077929?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [],
-      "ageSuitability": "allAges",
-      "categories": [
-        0,
-        3,
-        6
-      ],
-      "tags": [
-        "arts-culture",
-        "music",
-        "entertainment",
-        "live-event",
-        "all-ages",
-        "indoor"
-      ],
-      "timeOptions": [
-        {
-          "id": "dave-arcari-031226-1930",
-          "date": "2026-12-03",
-          "startTime": "19:30",
-          "durationMinutes": 180
-        }
-      ],
-      "recurrenceRules": []
-    },
-    {
-      "id": "womens_wellbeing_cycle",
-      "activityId": "womens_wellbeing_cycle",
-      "activityName": "Women's Wellbeing Cycle",
-      "description": "A gentle, sociable women-led cycle ride paced to the least confident rider, with bikes and helmets available to borrow.",
-      "venueName": "Aberdeen Cycle Hub - Seaton",
-      "minimumPrice": 0.0,
-      "maximumPrice": 0.0,
-      "activityLink": "https://www.eventbrite.co.uk/e/womens-wellbeing-cycle-tickets-1981742833161?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [],
-      "ageSuitability": "allAges",
-      "categories": [
-        1,
-        5,
-        9
-      ],
-      "tags": [
-        "fitness",
-        "cycling",
-        "wellness",
-        "outdoors",
-        "social",
-        "women",
-        "all-ages",
-        "free"
-      ],
-      "timeOptions": [
-        {
-          "id": "womens-cycle-261126-1000",
-          "date": "2026-11-26",
-          "startTime": "10:00",
-          "durationMinutes": 90
-        },
-        {
-          "id": "womens-cycle-031226-1000",
-          "date": "2026-12-03",
-          "startTime": "10:00",
-          "durationMinutes": 90
-        }
-      ],
-      "recurrenceRules": [
-        {
-          "frequency": "weekly",
-          "weekdays": [
-            "thursday"
-          ],
-          "startDate": "2026-11-05",
-          "endDate": "2026-12-03",
-          "startTime": "10:00",
-          "durationMinutes": 90
-        }
-      ]
-    },
-    {
       "id": "menopause_cafe_aberdeen_nook",
       "activityId": "menopause_cafe_aberdeen_nook",
       "activityName": "Menopause Cafe - Aberdeen Nook",
@@ -318,12 +108,6 @@
       ],
       "timeOptions": [
         {
-          "id": "menopause-cafe-051226-1030",
-          "date": "2026-12-05",
-          "startTime": "10:30",
-          "durationMinutes": 90
-        },
-        {
           "id": "menopause-cafe-161226-1030",
           "date": "2026-12-16",
           "startTime": "10:30",
@@ -331,17 +115,6 @@
         }
       ],
       "recurrenceRules": [
-        {
-          "frequency": "monthly",
-          "weekdays": [
-            "saturday"
-          ],
-          "startDate": "2026-10-03",
-          "endDate": "2026-12-05",
-          "startTime": "10:30",
-          "durationMinutes": 90,
-          "weekOfMonth": 1
-        },
         {
           "frequency": "monthly",
           "weekdays": [
@@ -354,74 +127,6 @@
           "weekOfMonth": 3
         }
       ]
-    },
-    {
-      "id": "christmas_baking_for_children",
-      "activityId": "christmas_baking_for_children",
-      "activityName": "Christmas Baking for Children",
-      "description": "A hands-on festive baking session for children, with an accompanying adult, creating seasonal treats in a historic setting.",
-      "venueName": "Hill of Tarvit Mansion & Garden",
-      "minimumPrice": 13.3,
-      "maximumPrice": 13.3,
-      "activityLink": "https://www.eventbrite.co.uk/e/christmas-baking-for-children-tickets-2000444991821?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [
-        "One accompanying adult"
-      ],
-      "ageSuitability": "children",
-      "categories": [
-        2,
-        10
-      ],
-      "tags": [
-        "food-drink",
-        "workshop",
-        "children",
-        "family-friendly",
-        "seasonal",
-        "christmas",
-        "major-holiday",
-        "indoor"
-      ],
-      "timeOptions": [
-        {
-          "id": "christmas-baking-051226-1100",
-          "date": "2026-12-05",
-          "startTime": "11:00",
-          "durationMinutes": 90
-        },
-        {
-          "id": "christmas-baking-051226-1300",
-          "date": "2026-12-05",
-          "startTime": "13:00",
-          "durationMinutes": 90
-        },
-        {
-          "id": "christmas-baking-051226-1500",
-          "date": "2026-12-05",
-          "startTime": "15:00",
-          "durationMinutes": 90
-        },
-        {
-          "id": "christmas-baking-061226-1100",
-          "date": "2026-12-06",
-          "startTime": "11:00",
-          "durationMinutes": 90
-        },
-        {
-          "id": "christmas-baking-061226-1300",
-          "date": "2026-12-06",
-          "startTime": "13:00",
-          "durationMinutes": 90
-        },
-        {
-          "id": "christmas-baking-061226-1500",
-          "date": "2026-12-06",
-          "startTime": "15:00",
-          "durationMinutes": 90
-        }
-      ],
-      "recurrenceRules": []
     },
     {
       "id": "castle_by_candlelight_christmas_tour",
@@ -449,30 +154,6 @@
         "major-holiday"
       ],
       "timeOptions": [
-        {
-          "id": "candlelight-tour-051226-1730",
-          "date": "2026-12-05",
-          "startTime": "17:30",
-          "durationMinutes": 90
-        },
-        {
-          "id": "candlelight-tour-051226-1830",
-          "date": "2026-12-05",
-          "startTime": "18:30",
-          "durationMinutes": 90
-        },
-        {
-          "id": "candlelight-tour-061226-1730",
-          "date": "2026-12-06",
-          "startTime": "17:30",
-          "durationMinutes": 90
-        },
-        {
-          "id": "candlelight-tour-061226-1830",
-          "date": "2026-12-06",
-          "startTime": "18:30",
-          "durationMinutes": 90
-        },
         {
           "id": "candlelight-tour-121226-1730",
           "date": "2026-12-12",
@@ -513,54 +194,6 @@
       "recurrenceRules": []
     },
     {
-      "id": "wreath_workshop_leith_hall",
-      "activityId": "wreath_workshop_leith_hall",
-      "activityName": "Wreath Workshop at Leith Hall",
-      "description": "Create a 12-inch Christmas wreath using foliage and biodegradable decorations gathered from the Leith Hall estate, with guidance from the gardeners.",
-      "venueName": "Leith Hall, Garden & Estate",
-      "minimumPrice": 37.65,
-      "maximumPrice": 37.65,
-      "activityLink": "https://www.eventbrite.co.uk/e/wreath-workshop-at-leith-hall-tickets-2001057103664?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [],
-      "ageSuitability": "allAges",
-      "categories": [
-        8,
-        9
-      ],
-      "tags": [
-        "workshop",
-        "learning",
-        "creative",
-        "social",
-        "all-ages",
-        "seasonal",
-        "christmas",
-        "major-holiday"
-      ],
-      "timeOptions": [
-        {
-          "id": "wreath-workshop-041226-1000",
-          "date": "2026-12-04",
-          "startTime": "10:00",
-          "durationMinutes": 120
-        },
-        {
-          "id": "wreath-workshop-041226-1300",
-          "date": "2026-12-04",
-          "startTime": "13:00",
-          "durationMinutes": 120
-        },
-        {
-          "id": "wreath-workshop-051226-1000",
-          "date": "2026-12-05",
-          "startTime": "10:00",
-          "durationMinutes": 120
-        }
-      ],
-      "recurrenceRules": []
-    },
-    {
       "id": "meet_santa_mackies",
       "activityId": "meet_santa_mackies",
       "activityName": "Meet Santa @ Mackie's 19.2",
@@ -585,18 +218,6 @@
         "santa"
       ],
       "timeOptions": [
-        {
-          "id": "meet-santa-051226-1100",
-          "date": "2026-12-05",
-          "startTime": "11:00",
-          "durationMinutes": 60
-        },
-        {
-          "id": "meet-santa-061226-1100",
-          "date": "2026-12-06",
-          "startTime": "11:00",
-          "durationMinutes": 60
-        },
         {
           "id": "meet-santa-121226-1100",
           "date": "2026-12-12",
@@ -1066,59 +687,6 @@
         }
       ],
       "recurrenceRules": []
-    },
-    {
-      "id": "beginners_ukulele_group_barthol_chapel_2026",
-      "activityId": "beginners_ukulele_group_barthol_chapel_2026",
-      "activityName": "Beginners Ukulele Group - Barthol Chapel Community Hub",
-      "description": null,
-      "venueName": "Barthol Chapel Community Hub, Barthol Chapel, Inverurie, AB51 8TD",
-      "minimumPrice": 15.0,
-      "maximumPrice": 15.0,
-      "activityLink": "https://visitabdn.com/events/3036729-beginners-ukulele-group-barthol-chapel-community-hub",
-      "bookingRequired": null,
-      "requirements": [
-        "Adult beginners class",
-        "Booking required",
-        "No previous ukulele or musical experience required"
-      ],
-      "ageSuitability": "adultsOnly",
-      "categories": [
-        0,
-        6
-      ],
-      "tags": [
-        "arts-culture",
-        "music",
-        "ukulele",
-        "class",
-        "workshop",
-        "beginners",
-        "adult",
-        "community",
-        "indoor"
-      ],
-      "timeOptions": [
-        {
-          "id": "ukulele-barthol-chapel-281126-1100",
-          "date": "2026-11-28",
-          "startTime": "11:00",
-          "durationMinutes": 90
-        }
-      ],
-      "recurrenceRules": [
-        {
-          "frequency": "monthly",
-          "weekdays": [
-            "saturday"
-          ],
-          "startDate": "2026-09-26",
-          "endDate": "2026-11-28",
-          "startTime": "11:00",
-          "durationMinutes": 90,
-          "weekOfMonth": 4
-        }
-      ]
     },
     {
       "id": "inchgarth_free_coffee_morning",
@@ -2583,14 +2151,13 @@
       "activityName": "Scottish Country Dancing - General Afternoon Class",
       "description": "An afternoon Scottish country dancing class offering regular social dancing and exercise.",
       "venueName": "Great Western Community Centre, 9 Ashley Park Drive, Aberdeen, AB10 6RY",
-      "minimumPrice": null,
-      "maximumPrice": null,
-      "activityLink": "https://www.aberdeenrscds.co.uk/classes",
+      "minimumPrice": 6,
+      "maximumPrice": 8,
+      "activityLink": "https://www.aberdeenrscds.co.uk/copy-of-general-wednesday-1",
       "bookingRequired": null,
       "requirements": [
-        "Runs during the dancing season",
-        "Bring a bottle of water",
-        "Contact Aberdeen RSCDS for current term dates"
+        "Members £6 per class; non-members £8; member term ticket £66",
+        "Bring water and flat soft-soled shoes"
       ],
       "ageSuitability": "allAges",
       "categories": [
@@ -2613,6 +2180,16 @@
             "thursday"
           ],
           "startDate": "2026-11-12",
+          "endDate": "2026-12-10",
+          "startTime": "13:30",
+          "durationMinutes": 90
+        },
+        {
+          "frequency": "weekly",
+          "weekdays": [
+            "thursday"
+          ],
+          "startDate": "2027-01-07",
           "endDate": "2027-03-25",
           "startTime": "13:30",
           "durationMinutes": 90
@@ -6847,14 +6424,13 @@
       "activityId": "kincorth_ceilidh_fun",
       "activityName": "Ceilidh Fun - Scottish Country Dancing",
       "description": "A Scottish country-dancing class focused on enjoyable ceilidh-style dancing.",
-      "venueName": "Kincorth Community Centre, Provost Watt Drive, Kincorth, Aberdeen, AB12 5NA",
+      "venueName": "El Shaddai Church Hall, Kincorth Circle, Aberdeen AB12 5NX",
       "minimumPrice": 6.0,
       "maximumPrice": 6.0,
       "activityLink": "https://www.aberdeenrscds.co.uk/copy-of-general-mondays",
       "bookingRequired": null,
       "requirements": [
-        "Runs on the 1st and 3rd Tuesday",
-        "Check RSCDS Aberdeen for term dates"
+        "First and third Tuesdays; no partner or experience necessary"
       ],
       "ageSuitability": "allAges",
       "categories": [
@@ -6870,9 +6446,75 @@
       ],
       "timeOptions": [
         {
-          "id": "kincorth-ceilidh-fun-011226-2000",
-          "date": "2026-12-01",
-          "startTime": "20:00",
+          "id": "kincorth_ceilidh_fun-20270105-1930",
+          "date": "2027-01-05",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_ceilidh_fun-20270119-1930",
+          "date": "2027-01-19",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_ceilidh_fun-20270202-1930",
+          "date": "2027-02-02",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_ceilidh_fun-20270216-1930",
+          "date": "2027-02-16",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_ceilidh_fun-20270302-1930",
+          "date": "2027-03-02",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_ceilidh_fun-20270316-1930",
+          "date": "2027-03-16",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_ceilidh_fun-20270406-1930",
+          "date": "2027-04-06",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_ceilidh_fun-20270420-1930",
+          "date": "2027-04-20",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_ceilidh_fun-20270504-1930",
+          "date": "2027-05-04",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_ceilidh_fun-20270518-1930",
+          "date": "2027-05-18",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_ceilidh_fun-20270601-1930",
+          "date": "2027-06-01",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_ceilidh_fun-20270615-1930",
+          "date": "2027-06-15",
+          "startTime": "19:30",
           "durationMinutes": 90
         }
       ],
@@ -7365,6 +7007,12 @@
           "durationMinutes": 60
         },
         {
+          "id": "art-books-blether-20270109-1430",
+          "date": "2027-01-09",
+          "startTime": "14:30",
+          "durationMinutes": 60
+        },
+        {
           "id": "art-books-blether-20270213-1430",
           "date": "2027-02-13",
           "startTime": "14:30",
@@ -7438,12 +7086,6 @@
         "learning"
       ],
       "timeOptions": [
-        {
-          "id": "cosmos-spotlight-tours-20261128-opening-time-not-listed",
-          "date": "2026-11-28",
-          "startTime": "Opening time not listed",
-          "durationMinutes": 30
-        },
         {
           "id": "cosmos-spotlight-tours-20270130-opening-time-not-listed",
           "date": "2027-01-30",
@@ -7537,30 +7179,6 @@
         "community"
       ],
       "timeOptions": [
-        {
-          "id": "festive-gallery-popups-20261128-1230",
-          "date": "2026-11-28",
-          "startTime": "12:30",
-          "durationMinutes": 30
-        },
-        {
-          "id": "festive-gallery-popups-20261128-1430",
-          "date": "2026-11-28",
-          "startTime": "14:30",
-          "durationMinutes": 30
-        },
-        {
-          "id": "festive-gallery-popups-20261205-1230",
-          "date": "2026-12-05",
-          "startTime": "12:30",
-          "durationMinutes": 30
-        },
-        {
-          "id": "festive-gallery-popups-20261205-1430",
-          "date": "2026-12-05",
-          "startTime": "14:30",
-          "durationMinutes": 30
-        },
         {
           "id": "festive-gallery-popups-20261212-1230",
           "date": "2026-12-12",
@@ -7704,42 +7322,6 @@
       ],
       "timeOptions": [
         {
-          "id": "curated-square-market-20261127-1200",
-          "date": "2026-11-27",
-          "startTime": "12:00",
-          "durationMinutes": 420
-        },
-        {
-          "id": "curated-square-market-20261128-1100",
-          "date": "2026-11-28",
-          "startTime": "11:00",
-          "durationMinutes": 480
-        },
-        {
-          "id": "curated-square-market-20261129-1100",
-          "date": "2026-11-29",
-          "startTime": "11:00",
-          "durationMinutes": 420
-        },
-        {
-          "id": "curated-square-market-20261204-1200",
-          "date": "2026-12-04",
-          "startTime": "12:00",
-          "durationMinutes": 420
-        },
-        {
-          "id": "curated-square-market-20261205-1100",
-          "date": "2026-12-05",
-          "startTime": "11:00",
-          "durationMinutes": 480
-        },
-        {
-          "id": "curated-square-market-20261206-1100",
-          "date": "2026-12-06",
-          "startTime": "11:00",
-          "durationMinutes": 420
-        },
-        {
           "id": "curated-square-market-20261211-1200",
           "date": "2026-12-11",
           "startTime": "12:00",
@@ -7792,40 +7374,6 @@
           "date": "2026-12-23",
           "startTime": "12:00",
           "durationMinutes": 420
-        }
-      ],
-      "recurrenceRules": []
-    },
-    {
-      "id": "we_too_relaxed_christmas",
-      "activityId": "we_too_relaxed_christmas",
-      "activityName": "We Too! Relaxed Christmas Party",
-      "description": "A sensory-considerate festive party with games, quieter music and optional Santa visit.",
-      "venueName": "Inchgarth Community Centre, Aberdeen",
-      "minimumPrice": 6,
-      "maximumPrice": 6,
-      "activityLink": "https://visitabdn.com/events/3186184-asn-we-too-relaxed-christmas-party-2026-inchgarth-community-centre",
-      "bookingRequired": true,
-      "requirements": [
-        "Tickets for children only",
-        "Parents or carers must remain on site"
-      ],
-      "ageSuitability": "children",
-      "categories": [
-        10,
-        9
-      ],
-      "tags": [
-        "christmas",
-        "inclusive",
-        "family-friendly"
-      ],
-      "timeOptions": [
-        {
-          "id": "we-too-relaxed-christmas-20261206-1330",
-          "date": "2026-12-06",
-          "startTime": "13:30",
-          "durationMinutes": 90
         }
       ],
       "recurrenceRules": []
@@ -8747,6 +8295,969 @@
           "durationMinutes": null
         }
       ]
+    },
+    {
+      "id": "kincorth_advanced_demo_el_shaddai",
+      "activityId": "kincorth_advanced_demo_el_shaddai",
+      "activityName": "Very Advanced / Demo Scottish Country Dancing",
+      "description": "Advanced technique and demonstration dance practice.",
+      "venueName": "El Shaddai Church Hall, Kincorth Circle, Aberdeen AB12 5NX",
+      "minimumPrice": 6,
+      "maximumPrice": 8,
+      "activityLink": "https://www.aberdeenrscds.co.uk/copy-of-ceilidh-tuesday",
+      "bookingRequired": null,
+      "requirements": [
+        "Members £6; non-members £8; experienced dancers"
+      ],
+      "ageSuitability": "allAges",
+      "categories": [
+        0,
+        1
+      ],
+      "tags": [
+        "dance",
+        "scottish-country-dancing",
+        "advanced",
+        "social"
+      ],
+      "timeOptions": [
+        {
+          "id": "kincorth_advanced_demo_el_shaddai-20270112-2000",
+          "date": "2027-01-12",
+          "startTime": "20:00",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_advanced_demo_el_shaddai-20270126-2000",
+          "date": "2027-01-26",
+          "startTime": "20:00",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_advanced_demo_el_shaddai-20270209-2000",
+          "date": "2027-02-09",
+          "startTime": "20:00",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_advanced_demo_el_shaddai-20270223-2000",
+          "date": "2027-02-23",
+          "startTime": "20:00",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_advanced_demo_el_shaddai-20270309-2000",
+          "date": "2027-03-09",
+          "startTime": "20:00",
+          "durationMinutes": 90
+        },
+        {
+          "id": "kincorth_advanced_demo_el_shaddai-20270323-2000",
+          "date": "2027-03-23",
+          "startTime": "20:00",
+          "durationMinutes": 90
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "ruthrieston_rscds_beginners",
+      "activityId": "ruthrieston_rscds_beginners",
+      "activityName": "Scottish Country Dancing – New Dancers and Improvers",
+      "description": "Learn basic Scottish dance steps and formations.",
+      "venueName": "Ruthrieston Community Centre",
+      "minimumPrice": 0,
+      "maximumPrice": 8,
+      "activityLink": "https://www.aberdeenrscds.co.uk/copy-of-general-plus-monday-1",
+      "bookingRequired": false,
+      "requirements": [
+        "First class free; members £6, non-members £8; term ticket £66"
+      ],
+      "ageSuitability": "allAges",
+      "categories": [
+        0,
+        1
+      ],
+      "tags": [
+        "dance",
+        "beginners",
+        "social",
+        "weekly"
+      ],
+      "timeOptions": [],
+      "recurrenceRules": [
+        {
+          "frequency": "weekly",
+          "weekdays": [
+            "wednesday"
+          ],
+          "startDate": "2026-12-09",
+          "endDate": "2026-12-09",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        },
+        {
+          "frequency": "weekly",
+          "weekdays": [
+            "wednesday"
+          ],
+          "startDate": "2027-01-06",
+          "endDate": "2027-03-24",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        }
+      ]
+    },
+    {
+      "id": "rscds_christmas_dance",
+      "activityId": "rscds_christmas_dance",
+      "activityName": "RSCDS Christmas Dance",
+      "description": "Social Scottish dancing with live music.",
+      "venueName": "Ashdale Hall, Westhill",
+      "minimumPrice": 8,
+      "maximumPrice": 17,
+      "activityLink": "https://www.aberdeenrscds.co.uk/events",
+      "bookingRequired": true,
+      "requirements": [
+        "Reception 19:00; tickets from classes; bring a mug"
+      ],
+      "ageSuitability": "allAges",
+      "categories": [
+        0,
+        1
+      ],
+      "tags": [
+        "dance",
+        "social",
+        "scottish-country-dancing"
+      ],
+      "timeOptions": [
+        {
+          "id": "rscds_christmas_dance-20261211-1930",
+          "date": "2026-12-11",
+          "startTime": "19:30",
+          "durationMinutes": 240
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "rscds_nice_easy_christmas",
+      "activityId": "rscds_nice_easy_christmas",
+      "activityName": "Christmas Beginners and Nice & Easy Dance",
+      "description": "An approachable dance evening with guided dances.",
+      "venueName": "Springfield Church Hall, Aberdeen",
+      "minimumPrice": null,
+      "maximumPrice": null,
+      "activityLink": "https://www.aberdeenrscds.co.uk/events",
+      "bookingRequired": false,
+      "requirements": [
+        "Tickets at the door; bring a mug"
+      ],
+      "ageSuitability": "allAges",
+      "categories": [
+        0,
+        1
+      ],
+      "tags": [
+        "dance",
+        "social",
+        "scottish-country-dancing"
+      ],
+      "timeOptions": [
+        {
+          "id": "rscds_nice_easy_christmas-20261216-1930",
+          "date": "2026-12-16",
+          "startTime": "19:30",
+          "durationMinutes": 90
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "rscds_spring_dance",
+      "activityId": "rscds_spring_dance",
+      "activityName": "RSCDS Spring Dance",
+      "description": "Scottish country dance evening with live band.",
+      "venueName": "Ashdale Hall, Westhill",
+      "minimumPrice": null,
+      "maximumPrice": null,
+      "activityLink": "https://www.aberdeenrscds.co.uk/events",
+      "bookingRequired": null,
+      "requirements": [
+        "Further details to be announced"
+      ],
+      "ageSuitability": "allAges",
+      "categories": [
+        0,
+        1
+      ],
+      "tags": [
+        "dance",
+        "social",
+        "scottish-country-dancing"
+      ],
+      "timeOptions": [
+        {
+          "id": "rscds_spring_dance-20270312-1930",
+          "date": "2027-03-12",
+          "startTime": "19:30",
+          "durationMinutes": 210
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "aac_drama_8_11",
+      "activityId": "aac_drama_8_11",
+      "activityName": "Drama (8–11ish)",
+      "description": "Drama games, improvisation and group performance skills.",
+      "venueName": "Aberdeen Arts Centre, 33 King Street",
+      "minimumPrice": 94.86,
+      "maximumPrice": 94.86,
+      "activityLink": "https://www.aberdeenartscentre.com/creative-learning/drama-8-11",
+      "bookingRequired": true,
+      "requirements": [
+        "Ages approximately 8–11; £94.86 for term, not per session; no class 13 February"
+      ],
+      "ageSuitability": "children",
+      "categories": [
+        0,
+        8
+      ],
+      "tags": [
+        "drama",
+        "children",
+        "creative",
+        "class"
+      ],
+      "timeOptions": [
+        {
+          "id": "aac_drama_8_11-20270109-1000",
+          "date": "2027-01-09",
+          "startTime": "10:00",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_8_11-20270116-1000",
+          "date": "2027-01-16",
+          "startTime": "10:00",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_8_11-20270123-1000",
+          "date": "2027-01-23",
+          "startTime": "10:00",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_8_11-20270130-1000",
+          "date": "2027-01-30",
+          "startTime": "10:00",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_8_11-20270206-1000",
+          "date": "2027-02-06",
+          "startTime": "10:00",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_8_11-20270220-1000",
+          "date": "2027-02-20",
+          "startTime": "10:00",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_8_11-20270227-1000",
+          "date": "2027-02-27",
+          "startTime": "10:00",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_8_11-20270306-1000",
+          "date": "2027-03-06",
+          "startTime": "10:00",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_8_11-20270313-1000",
+          "date": "2027-03-13",
+          "startTime": "10:00",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_8_11-20270320-1000",
+          "date": "2027-03-20",
+          "startTime": "10:00",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_8_11-20270327-1000",
+          "date": "2027-03-27",
+          "startTime": "10:00",
+          "durationMinutes": 60
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "aac_drama_older",
+      "activityId": "aac_drama_older",
+      "activityName": "Drama for Young People",
+      "description": "Collaborative drama, script work and improvisation.",
+      "venueName": "Aberdeen Arts Centre, 33 King Street",
+      "minimumPrice": 94.86,
+      "maximumPrice": 94.86,
+      "activityLink": "https://www.aberdeenartscentre.com/creative-learning/drama-12-17",
+      "bookingRequired": true,
+      "requirements": [
+        "Page heading says 12–17ish, session details say 12–15ish; confirm eligibility with organiser; £94.86 for term; no class 13 February"
+      ],
+      "ageSuitability": "children",
+      "categories": [
+        0,
+        8
+      ],
+      "tags": [
+        "drama",
+        "teenagers",
+        "creative",
+        "class"
+      ],
+      "timeOptions": [
+        {
+          "id": "aac_drama_older-20270109-1130",
+          "date": "2027-01-09",
+          "startTime": "11:30",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_older-20270116-1130",
+          "date": "2027-01-16",
+          "startTime": "11:30",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_older-20270123-1130",
+          "date": "2027-01-23",
+          "startTime": "11:30",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_older-20270130-1130",
+          "date": "2027-01-30",
+          "startTime": "11:30",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_older-20270206-1130",
+          "date": "2027-02-06",
+          "startTime": "11:30",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_older-20270220-1130",
+          "date": "2027-02-20",
+          "startTime": "11:30",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_older-20270227-1130",
+          "date": "2027-02-27",
+          "startTime": "11:30",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_older-20270306-1130",
+          "date": "2027-03-06",
+          "startTime": "11:30",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_older-20270313-1130",
+          "date": "2027-03-13",
+          "startTime": "11:30",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_older-20270320-1130",
+          "date": "2027-03-20",
+          "startTime": "11:30",
+          "durationMinutes": 60
+        },
+        {
+          "id": "aac_drama_older-20270327-1130",
+          "date": "2027-03-27",
+          "startTime": "11:30",
+          "durationMinutes": 60
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "aac_adult_drama_toolbox",
+      "activityId": "aac_adult_drama_toolbox",
+      "activityName": "Drama Toolbox for Adults",
+      "description": "Group acting exercises, improvisation and devising theatre.",
+      "venueName": "Aberdeen Arts Centre, 33 King Street",
+      "minimumPrice": 99,
+      "maximumPrice": 99,
+      "activityLink": "https://visitabdn.com/events/3203759-drama-toolbox-for-adults-full-term-january-aberdeen-arts-centre",
+      "bookingRequired": true,
+      "requirements": [
+        "Ages 18+; £99 full term; confirm session length with organiser"
+      ],
+      "ageSuitability": "adultsOnly",
+      "categories": [
+        0,
+        8
+      ],
+      "tags": [
+        "drama",
+        "adult",
+        "creative",
+        "beginners"
+      ],
+      "timeOptions": [
+        {
+          "id": "aac_adult_drama_toolbox-20270113-1930",
+          "date": "2027-01-13",
+          "startTime": "19:30",
+          "durationMinutes": null
+        },
+        {
+          "id": "aac_adult_drama_toolbox-20270120-1930",
+          "date": "2027-01-20",
+          "startTime": "19:30",
+          "durationMinutes": null
+        },
+        {
+          "id": "aac_adult_drama_toolbox-20270127-1930",
+          "date": "2027-01-27",
+          "startTime": "19:30",
+          "durationMinutes": null
+        },
+        {
+          "id": "aac_adult_drama_toolbox-20270203-1930",
+          "date": "2027-02-03",
+          "startTime": "19:30",
+          "durationMinutes": null
+        },
+        {
+          "id": "aac_adult_drama_toolbox-20270210-1930",
+          "date": "2027-02-10",
+          "startTime": "19:30",
+          "durationMinutes": null
+        },
+        {
+          "id": "aac_adult_drama_toolbox-20270217-1930",
+          "date": "2027-02-17",
+          "startTime": "19:30",
+          "durationMinutes": null
+        },
+        {
+          "id": "aac_adult_drama_toolbox-20270224-1930",
+          "date": "2027-02-24",
+          "startTime": "19:30",
+          "durationMinutes": null
+        },
+        {
+          "id": "aac_adult_drama_toolbox-20270303-1930",
+          "date": "2027-03-03",
+          "startTime": "19:30",
+          "durationMinutes": null
+        },
+        {
+          "id": "aac_adult_drama_toolbox-20270310-1930",
+          "date": "2027-03-10",
+          "startTime": "19:30",
+          "durationMinutes": null
+        },
+        {
+          "id": "aac_adult_drama_toolbox-20270317-1930",
+          "date": "2027-03-17",
+          "startTime": "19:30",
+          "durationMinutes": null
+        },
+        {
+          "id": "aac_adult_drama_toolbox-20270324-1930",
+          "date": "2027-03-24",
+          "startTime": "19:30",
+          "durationMinutes": null
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "asc_astronomy_club",
+      "activityId": "asc_astronomy_club",
+      "activityName": "Astronomy Club",
+      "description": "Four-week club exploring astronomy through practical activities and expert input.",
+      "venueName": "Aberdeen Science Centre",
+      "minimumPrice": 40,
+      "maximumPrice": 40,
+      "activityLink": "https://www.aberdeensciencecentre.org/events/astronomy-club",
+      "bookingRequired": true,
+      "requirements": [
+        "Ages 14+; advertised four-week programme £40; confirm individual dates when booking"
+      ],
+      "ageSuitability": "allAges",
+      "categories": [
+        8
+      ],
+      "tags": [
+        "science",
+        "astronomy",
+        "learning",
+        "club"
+      ],
+      "timeOptions": [],
+      "recurrenceRules": [
+        {
+          "frequency": "weekly",
+          "weekdays": [
+            "friday"
+          ],
+          "startDate": "2027-02-12",
+          "endDate": "2027-03-05",
+          "startTime": "18:00",
+          "durationMinutes": 120
+        }
+      ]
+    },
+    {
+      "id": "asc_holiday_hangout",
+      "activityId": "asc_holiday_hangout",
+      "activityName": "Holiday Hangout",
+      "description": "Hands-on science and engineering holiday activities.",
+      "venueName": "Aberdeen Science Centre",
+      "minimumPrice": 20,
+      "maximumPrice": 20,
+      "activityLink": "https://www.aberdeensciencecentre.org/events/holiday-hangout",
+      "bookingRequired": true,
+      "requirements": [
+        "Ages 6–12"
+      ],
+      "ageSuitability": "children",
+      "categories": [
+        8,
+        10
+      ],
+      "tags": [
+        "science",
+        "children",
+        "holiday",
+        "stem"
+      ],
+      "timeOptions": [
+        {
+          "id": "asc_holiday_hangout-20261221-0930",
+          "date": "2026-12-21",
+          "startTime": "09:30",
+          "durationMinutes": 270
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "asc_science_santa",
+      "activityId": "asc_science_santa",
+      "activityName": "Science with Santa",
+      "description": "Seasonal Santa experience at the science centre.",
+      "venueName": "Aberdeen Science Centre",
+      "minimumPrice": 5,
+      "maximumPrice": 5,
+      "activityLink": "https://www.aberdeensciencecentre.org/events/science-with-santa",
+      "bookingRequired": true,
+      "requirements": [
+        "£5 per child; advertised event window 10:00–14:30; check slot availability"
+      ],
+      "ageSuitability": "allAges",
+      "categories": [
+        10
+      ],
+      "tags": [
+        "christmas",
+        "santa",
+        "family-friendly"
+      ],
+      "timeOptions": [
+        {
+          "id": "asc_science_santa-20261219-multiple",
+          "date": "2026-12-19",
+          "startTime": "Multiple",
+          "durationMinutes": null
+        },
+        {
+          "id": "asc_science_santa-20261220-multiple",
+          "date": "2026-12-20",
+          "startTime": "Multiple",
+          "durationMinutes": null
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "asc_space_club",
+      "activityId": "asc_space_club",
+      "activityName": "Space Club",
+      "description": "Practical space science activities for young learners.",
+      "venueName": "Aberdeen Science Centre",
+      "minimumPrice": 10,
+      "maximumPrice": 10,
+      "activityLink": "https://www.aberdeensciencecentre.org/events/space-workshop",
+      "bookingRequired": true,
+      "requirements": [
+        "Ages 7–12; confirm session availability; advertised start date only entered"
+      ],
+      "ageSuitability": "children",
+      "categories": [
+        8,
+        10
+      ],
+      "tags": [
+        "science",
+        "space",
+        "children"
+      ],
+      "timeOptions": [
+        {
+          "id": "asc_space_club-20261223-1000",
+          "date": "2026-12-23",
+          "startTime": "10:00",
+          "durationMinutes": 180
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "asc_wee_wonderers",
+      "activityId": "asc_wee_wonderers",
+      "activityName": "Wee Wonderers",
+      "description": "Weekly early-years science play, stories and exploration.",
+      "venueName": "Aberdeen Science Centre",
+      "minimumPrice": null,
+      "maximumPrice": null,
+      "activityLink": "https://www.aberdeensciencecentre.org/events/wee-wonderers",
+      "bookingRequired": true,
+      "requirements": [
+        "Ages 2–5; check booking options and holiday exceptions"
+      ],
+      "ageSuitability": "children",
+      "categories": [
+        8,
+        10
+      ],
+      "tags": [
+        "science",
+        "early-years",
+        "children",
+        "weekly"
+      ],
+      "timeOptions": [],
+      "recurrenceRules": [
+        {
+          "frequency": "weekly",
+          "weekdays": [
+            "monday"
+          ],
+          "startDate": "2027-01-11",
+          "endDate": "2027-03-08",
+          "startTime": "10:00",
+          "durationMinutes": 120
+        }
+      ]
+    },
+    {
+      "id": "grays_textile_design_print",
+      "activityId": "grays_textile_design_print",
+      "activityName": "Textile Design and Print",
+      "description": "Six evening workshops exploring screen printing and fabric design.",
+      "venueName": "Gray’s School of Art, Robert Gordon University",
+      "minimumPrice": null,
+      "maximumPrice": null,
+      "activityLink": "https://www.eventbrite.co.uk/e/textile-design-and-print-with-helen-greensmith-tickets-2005084830704",
+      "bookingRequired": true,
+      "requirements": [
+        "Ages 18+; beginner to intermediate; six-week block; no session 10 February"
+      ],
+      "ageSuitability": "adultsOnly",
+      "categories": [
+        0,
+        8
+      ],
+      "tags": [
+        "textiles",
+        "craft",
+        "creative",
+        "workshop"
+      ],
+      "timeOptions": [
+        {
+          "id": "grays_textile_design_print-20270127-1830",
+          "date": "2027-01-27",
+          "startTime": "18:30",
+          "durationMinutes": 150
+        },
+        {
+          "id": "grays_textile_design_print-20270203-1830",
+          "date": "2027-02-03",
+          "startTime": "18:30",
+          "durationMinutes": 150
+        },
+        {
+          "id": "grays_textile_design_print-20270217-1830",
+          "date": "2027-02-17",
+          "startTime": "18:30",
+          "durationMinutes": 150
+        },
+        {
+          "id": "grays_textile_design_print-20270224-1830",
+          "date": "2027-02-24",
+          "startTime": "18:30",
+          "durationMinutes": 150
+        },
+        {
+          "id": "grays_textile_design_print-20270303-1830",
+          "date": "2027-03-03",
+          "startTime": "18:30",
+          "durationMinutes": 150
+        },
+        {
+          "id": "grays_textile_design_print-20270310-1830",
+          "date": "2027-03-10",
+          "startTime": "18:30",
+          "durationMinutes": 150
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "music4u_youth_choir_taster",
+      "activityId": "music4u_youth_choir_taster",
+      "activityName": "Our Aberdeen Youth Choir – Free Taster",
+      "description": "Inclusive singing session for young people of all abilities.",
+      "venueName": "Rosemount Community Centre",
+      "minimumPrice": 0,
+      "maximumPrice": 0,
+      "activityLink": "https://visitabdn.com/events/3177608-free-taster-music-4-us-our-aberdeen-youth-choir-for-ages-8-14-rosemount-community-education-centre",
+      "bookingRequired": null,
+      "requirements": [
+        "Ages 8–14; contact info@m4u.org.uk to book or enquire; bring water and comfortable clothing"
+      ],
+      "ageSuitability": "children",
+      "categories": [
+        0,
+        9
+      ],
+      "tags": [
+        "choir",
+        "singing",
+        "children",
+        "inclusive",
+        "free"
+      ],
+      "timeOptions": [
+        {
+          "id": "music4u_youth_choir_taster-20270109-1100",
+          "date": "2027-01-09",
+          "startTime": "11:00",
+          "durationMinutes": 120
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "ramms_rosemount",
+      "activityId": "ramms_rosemount",
+      "activityName": "Rosemount and Midstocket Men’s Shed – Community Meeting",
+      "description": "Social meetings for practical projects, skills and community connections.",
+      "venueName": "Rosemount Community Centre",
+      "minimumPrice": null,
+      "maximumPrice": null,
+      "activityLink": "https://www.ramms.org.uk/",
+      "bookingRequired": false,
+      "requirements": [
+        "Contact hello@ramms.org.uk; confirm holiday opening and membership eligibility"
+      ],
+      "ageSuitability": "allAges",
+      "categories": [
+        8,
+        9
+      ],
+      "tags": [
+        "mens-shed",
+        "community",
+        "social",
+        "hobbies"
+      ],
+      "timeOptions": [],
+      "recurrenceRules": [
+        {
+          "frequency": "weekly",
+          "weekdays": [
+            "wednesday"
+          ],
+          "startDate": "2026-12-09",
+          "endDate": null,
+          "startTime": "18:30",
+          "durationMinutes": 120
+        }
+      ]
+    },
+    {
+      "id": "ramms_bonnymuir",
+      "activityId": "ramms_bonnymuir",
+      "activityName": "Rosemount and Midstocket Men’s Shed – Workshop",
+      "description": "Practical repair and community projects at the workshop.",
+      "venueName": "Bonnymuir Green, Aberdeen",
+      "minimumPrice": null,
+      "maximumPrice": null,
+      "activityLink": "https://www.ramms.org.uk/",
+      "bookingRequired": false,
+      "requirements": [
+        "Contact hello@ramms.org.uk; confirm holiday opening and membership eligibility"
+      ],
+      "ageSuitability": "allAges",
+      "categories": [
+        8,
+        9
+      ],
+      "tags": [
+        "mens-shed",
+        "woodworking",
+        "community",
+        "hobbies"
+      ],
+      "timeOptions": [],
+      "recurrenceRules": [
+        {
+          "frequency": "weekly",
+          "weekdays": [
+            "tuesday"
+          ],
+          "startDate": "2026-12-08",
+          "endDate": null,
+          "startTime": "13:30",
+          "durationMinutes": 150
+        },
+        {
+          "frequency": "weekly",
+          "weekdays": [
+            "thursday"
+          ],
+          "startDate": "2026-12-10",
+          "endDate": null,
+          "startTime": "10:00",
+          "durationMinutes": 150
+        }
+      ]
+    },
+    {
+      "id": "uoa_stone_questiony",
+      "activityId": "uoa_stone_questiony",
+      "activityName": "The Stone of Questiony – The Political Life of a Scottish Icon",
+      "description": "A talk exploring the historical and political significance of the Stone of Destiny.",
+      "venueName": "Sir Duncan Rice Library, University of Aberdeen",
+      "minimumPrice": null,
+      "maximumPrice": null,
+      "activityLink": "https://www.eventbrite.co.uk/e/talk-the-stone-of-questiony-the-political-life-of-a-scottish-icon-tickets-2004836958311",
+      "bookingRequired": true,
+      "requirements": [
+        "Doors 17:45"
+      ],
+      "ageSuitability": "allAges",
+      "categories": [
+        0,
+        8
+      ],
+      "tags": [
+        "history",
+        "talk",
+        "learning"
+      ],
+      "timeOptions": [
+        {
+          "id": "uoa_stone_questiony-20270211-1800",
+          "date": "2027-02-11",
+          "startTime": "18:00",
+          "durationMinutes": 60
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "teca_wedding_exhibition",
+      "activityId": "teca_wedding_exhibition",
+      "activityName": "Your Wedding Exhibition",
+      "description": "Wedding suppliers, planning ideas and fashion shows.",
+      "venueName": "TECA, Aberdeen",
+      "minimumPrice": 0,
+      "maximumPrice": 15,
+      "activityLink": "https://www.teca.co.uk/events/your-wedding-exhibition-2027/",
+      "bookingRequired": true,
+      "requirements": [
+        "Under 16 free with adult 18+; £15 plus fees per adult; group of four £50 plus fees"
+      ],
+      "ageSuitability": "allAges",
+      "categories": [
+        6,
+        9
+      ],
+      "tags": [
+        "exhibition",
+        "weddings",
+        "local-business"
+      ],
+      "timeOptions": [
+        {
+          "id": "teca_wedding_exhibition-20270123-1000",
+          "date": "2027-01-23",
+          "startTime": "10:00",
+          "durationMinutes": 420
+        },
+        {
+          "id": "teca_wedding_exhibition-20270124-1000",
+          "date": "2027-01-24",
+          "startTime": "10:00",
+          "durationMinutes": 420
+        }
+      ],
+      "recurrenceRules": []
+    },
+    {
+      "id": "teca_national_brick_events",
+      "activityId": "teca_national_brick_events",
+      "activityName": "National Brick Events",
+      "description": "Brick-built displays, traders and building activities.",
+      "venueName": "TECA, Aberdeen",
+      "minimumPrice": 0,
+      "maximumPrice": null,
+      "activityLink": "https://www.teca.co.uk/events/national-brick-events-2027/",
+      "bookingRequired": true,
+      "requirements": [
+        "Tickets from £7; under 5 free with paying adult 18+; 10:00 earlybird entry"
+      ],
+      "ageSuitability": "allAges",
+      "categories": [
+        6,
+        10
+      ],
+      "tags": [
+        "lego",
+        "family-friendly",
+        "exhibition"
+      ],
+      "timeOptions": [
+        {
+          "id": "teca_national_brick_events-20270214-1000",
+          "date": "2027-02-14",
+          "startTime": "10:00",
+          "durationMinutes": null
+        }
+      ],
+      "recurrenceRules": []
     }
   ]
 }
