@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T18:18:00Z",
+  "updatedAt": "2026-12-09T18:57:11Z",
   "activities": [
     {
       "id": "festive_afternoon_tea_castle_fraser",
@@ -6549,12 +6549,6 @@
       ],
       "timeOptions": [
         {
-          "id": "kincorth-advanced-demo-scottish-dance-081226-2000",
-          "date": "2026-12-08",
-          "startTime": "20:00",
-          "durationMinutes": 90
-        },
-        {
           "id": "kincorth-advanced-demo-scottish-dance-221226-2000",
           "date": "2026-12-22",
           "startTime": "20:00",
@@ -7765,39 +7759,6 @@
           "durationMinutes": 150
         }
       ]
-    },
-    {
-      "id": "rosemount_repairs",
-      "activityId": "rosemount_repairs",
-      "activityName": "Old to New Repairs and Alterations",
-      "description": "Bring clothing or textile projects for repairs and alterations.",
-      "venueName": "Rosemount Community Centre, Belgrave Terrace, Aberdeen",
-      "minimumPrice": 2.5,
-      "maximumPrice": 2.5,
-      "activityLink": "https://www.rcca.info/_files/ugd/1cf1bc_26ddf15c771c48ec810d02fce3a809b9.pdf",
-      "bookingRequired": null,
-      "requirements": [
-        "Enquiries: rosemountcca@gmail.com"
-      ],
-      "ageSuitability": "allAges",
-      "categories": [
-        8,
-        9
-      ],
-      "tags": [
-        "sewing",
-        "craft",
-        "community"
-      ],
-      "timeOptions": [
-        {
-          "id": "rosemount-repairs-20261208-1400",
-          "date": "2026-12-08",
-          "startTime": "14:00",
-          "durationMinutes": 120
-        }
-      ],
-      "recurrenceRules": []
     },
     {
       "id": "rosemount_chair_yoga",
