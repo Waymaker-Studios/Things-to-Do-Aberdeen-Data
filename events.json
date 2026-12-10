@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T18:57:11Z",
+  "updatedAt": "2026-12-10T20:53:33Z",
   "activities": [
     {
       "id": "festive_afternoon_tea_castle_fraser",
@@ -238,103 +238,6 @@
         }
       ],
       "recurrenceRules": []
-    },
-    {
-      "id": "conversation_cafe_neurodiversity",
-      "activityId": "conversation_cafe_neurodiversity",
-      "activityName": "Conversation Cafe - Neurodiversity",
-      "description": "A calm, informal space for neurodivergent adults with mental health challenges to connect, share experiences or simply listen over a cup of tea.",
-      "venueName": "The Nook Aberdeen",
-      "minimumPrice": 0.0,
-      "maximumPrice": 0.0,
-      "activityLink": "https://www.eventbrite.co.uk/e/conversation-cafe-neurodiversity-tickets-2002053484867?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [
-        "Age 16 or older"
-      ],
-      "ageSuitability": "adultsOnly",
-      "categories": [
-        7,
-        9
-      ],
-      "tags": [
-        "wellness",
-        "social",
-        "support",
-        "community",
-        "neurodiversity",
-        "adult",
-        "free"
-      ],
-      "timeOptions": [
-        {
-          "id": "conversation-cafe-neurodiversity-091226-1800",
-          "date": "2026-12-09",
-          "startTime": "18:00",
-          "durationMinutes": 60
-        }
-      ],
-      "recurrenceRules": [
-        {
-          "frequency": "monthly",
-          "weekdays": [
-            "wednesday"
-          ],
-          "startDate": "2026-10-14",
-          "endDate": "2026-12-09",
-          "startTime": "18:00",
-          "durationMinutes": 60,
-          "weekOfMonth": 2
-        }
-      ]
-    },
-    {
-      "id": "grief_cafe",
-      "activityId": "grief_cafe",
-      "activityName": "Grief Cafe",
-      "description": "A relaxed and compassionate space for adults experiencing bereavement to meet others, share experiences or simply sit and listen without pressure.",
-      "venueName": "The Nook Aberdeen",
-      "minimumPrice": 0.0,
-      "maximumPrice": 0.0,
-      "activityLink": "https://www.eventbrite.co.uk/e/grief-cafe-tickets-2002067687347?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [],
-      "ageSuitability": "adultsOnly",
-      "categories": [
-        7,
-        9
-      ],
-      "tags": [
-        "wellness",
-        "social",
-        "support",
-        "community",
-        "grief",
-        "bereavement",
-        "adult",
-        "free"
-      ],
-      "timeOptions": [
-        {
-          "id": "grief-cafe-091226-1300",
-          "date": "2026-12-09",
-          "startTime": "13:00",
-          "durationMinutes": 90
-        }
-      ],
-      "recurrenceRules": [
-        {
-          "frequency": "monthly",
-          "weekdays": [
-            "wednesday"
-          ],
-          "startDate": "2026-10-14",
-          "endDate": "2026-12-09",
-          "startTime": "13:00",
-          "durationMinutes": 90,
-          "weekOfMonth": 2
-        }
-      ]
     },
     {
       "id": "john_scott_comedy_club",
@@ -8347,16 +8250,6 @@
       ],
       "timeOptions": [],
       "recurrenceRules": [
-        {
-          "frequency": "weekly",
-          "weekdays": [
-            "wednesday"
-          ],
-          "startDate": "2026-12-09",
-          "endDate": "2026-12-09",
-          "startTime": "19:30",
-          "durationMinutes": 90
-        },
         {
           "frequency": "weekly",
           "weekdays": [
