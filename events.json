@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T20:43:37Z",
+  "updatedAt": "2026-12-13T19:55:27Z",
   "activities": [
     {
       "id": "festive_afternoon_tea_castle_fraser",
@@ -30,18 +30,6 @@
         "major-holiday"
       ],
       "timeOptions": [
-        {
-          "id": "festive-tea-121226-1400",
-          "date": "2026-12-12",
-          "startTime": "14:00",
-          "durationMinutes": 60
-        },
-        {
-          "id": "festive-tea-121226-1500",
-          "date": "2026-12-12",
-          "startTime": "15:00",
-          "durationMinutes": 60
-        },
         {
           "id": "festive-tea-131226-1400",
           "date": "2026-12-13",
@@ -155,18 +143,6 @@
       ],
       "timeOptions": [
         {
-          "id": "candlelight-tour-121226-1730",
-          "date": "2026-12-12",
-          "startTime": "17:30",
-          "durationMinutes": 90
-        },
-        {
-          "id": "candlelight-tour-121226-1830",
-          "date": "2026-12-12",
-          "startTime": "18:30",
-          "durationMinutes": 90
-        },
-        {
           "id": "candlelight-tour-191226-1730",
           "date": "2026-12-19",
           "startTime": "17:30",
@@ -219,12 +195,6 @@
       ],
       "timeOptions": [
         {
-          "id": "meet-santa-121226-1100",
-          "date": "2026-12-12",
-          "startTime": "11:00",
-          "durationMinutes": 60
-        },
-        {
           "id": "meet-santa-131226-1100",
           "date": "2026-12-13",
           "startTime": "11:00",
@@ -235,40 +205,6 @@
           "date": "2026-12-19",
           "startTime": "11:00",
           "durationMinutes": 60
-        }
-      ],
-      "recurrenceRules": []
-    },
-    {
-      "id": "john_scott_comedy_club",
-      "activityId": "john_scott_comedy_club",
-      "activityName": "John Scott - Comedy Club",
-      "description": "A live stand-up comedy night headlined by Scottish comedian John Scott at Breakneck Comedy Club.",
-      "venueName": "Breakneck Comedy",
-      "minimumPrice": 16.96,
-      "maximumPrice": 16.96,
-      "activityLink": "https://www.eventbrite.co.uk/e/john-scott-tickets-1979748271373?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [],
-      "ageSuitability": "allAges",
-      "categories": [
-        0,
-        9
-      ],
-      "tags": [
-        "comedy",
-        "live-event",
-        "entertainment",
-        "social",
-        "all-ages",
-        "indoor"
-      ],
-      "timeOptions": [
-        {
-          "id": "john-scott-121226-1930",
-          "date": "2026-12-12",
-          "startTime": "19:30",
-          "durationMinutes": 120
         }
       ],
       "recurrenceRules": []
@@ -6882,12 +6818,6 @@
       ],
       "timeOptions": [
         {
-          "id": "art-books-blether-20261212-1430",
-          "date": "2026-12-12",
-          "startTime": "14:30",
-          "durationMinutes": 60
-        },
-        {
           "id": "art-books-blether-20270109-1430",
           "date": "2027-01-09",
           "startTime": "14:30",
@@ -7061,18 +6991,6 @@
       ],
       "timeOptions": [
         {
-          "id": "festive-gallery-popups-20261212-1230",
-          "date": "2026-12-12",
-          "startTime": "12:30",
-          "durationMinutes": 30
-        },
-        {
-          "id": "festive-gallery-popups-20261212-1430",
-          "date": "2026-12-12",
-          "startTime": "14:30",
-          "durationMinutes": 30
-        },
-        {
           "id": "festive-gallery-popups-20261219-1230",
           "date": "2026-12-19",
           "startTime": "12:30",
@@ -7140,12 +7058,6 @@
         "christmas"
       ],
       "timeOptions": [
-        {
-          "id": "curated-square-market-20261212-1100",
-          "date": "2026-12-12",
-          "startTime": "11:00",
-          "durationMinutes": 480
-        },
         {
           "id": "curated-square-market-20261213-1100",
           "date": "2026-12-13",
