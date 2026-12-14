@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T19:55:27Z",
+  "updatedAt": "2026-12-14T22:37:35Z",
   "activities": [
     {
       "id": "festive_afternoon_tea_castle_fraser",
@@ -30,18 +30,6 @@
         "major-holiday"
       ],
       "timeOptions": [
-        {
-          "id": "festive-tea-131226-1400",
-          "date": "2026-12-13",
-          "startTime": "14:00",
-          "durationMinutes": 60
-        },
-        {
-          "id": "festive-tea-131226-1500",
-          "date": "2026-12-13",
-          "startTime": "15:00",
-          "durationMinutes": 60
-        },
         {
           "id": "festive-tea-191226-1400",
           "date": "2026-12-19",
@@ -195,53 +183,10 @@
       ],
       "timeOptions": [
         {
-          "id": "meet-santa-131226-1100",
-          "date": "2026-12-13",
-          "startTime": "11:00",
-          "durationMinutes": 60
-        },
-        {
           "id": "meet-santa-191226-1100",
           "date": "2026-12-19",
           "startTime": "11:00",
           "durationMinutes": 60
-        }
-      ],
-      "recurrenceRules": []
-    },
-    {
-      "id": "kincorth_waits_merry_olde_christmas",
-      "activityId": "kincorth_waits_merry_olde_christmas",
-      "activityName": "Kincorth Waits: Have a Merry Olde Christmas!",
-      "description": "A festive concert of Medieval and Renaissance music, Scottish tunes and Christmas carols performed by Kincorth Waits with guest ensembles.",
-      "venueName": "St. Nicholas Kirk Aberdeen",
-      "minimumPrice": 0.0,
-      "maximumPrice": 0.0,
-      "activityLink": "https://www.eventbrite.co.uk/e/kincorth-waitshave-a-merry-olde-christmas-tickets-1989073937692?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [],
-      "ageSuitability": "allAges",
-      "categories": [
-        0,
-        3,
-        9
-      ],
-      "tags": [
-        "arts-culture",
-        "music",
-        "social",
-        "live-event",
-        "all-ages",
-        "seasonal",
-        "christmas",
-        "major-holiday"
-      ],
-      "timeOptions": [
-        {
-          "id": "kincorth-waits-131226-1400",
-          "date": "2026-12-13",
-          "startTime": "14:00",
-          "durationMinutes": 90
         }
       ],
       "recurrenceRules": []
@@ -271,12 +216,6 @@
         "santa"
       ],
       "timeOptions": [
-        {
-          "id": "father-christmas-castle-fraser-131226-multiple",
-          "date": "2026-12-13",
-          "startTime": "Multiple",
-          "durationMinutes": 30
-        },
         {
           "id": "father-christmas-castle-fraser-191226-multiple",
           "date": "2026-12-19",
@@ -7058,12 +6997,6 @@
         "christmas"
       ],
       "timeOptions": [
-        {
-          "id": "curated-square-market-20261213-1100",
-          "date": "2026-12-13",
-          "startTime": "11:00",
-          "durationMinutes": 420
-        },
         {
           "id": "curated-square-market-20261218-1200",
           "date": "2026-12-18",
