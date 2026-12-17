@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T22:37:35Z",
+  "updatedAt": "2026-12-17T11:40:09Z",
   "activities": [
     {
       "id": "festive_afternoon_tea_castle_fraser",
@@ -56,53 +56,6 @@
         }
       ],
       "recurrenceRules": []
-    },
-    {
-      "id": "menopause_cafe_aberdeen_nook",
-      "activityId": "menopause_cafe_aberdeen_nook",
-      "activityName": "Menopause Cafe - Aberdeen Nook",
-      "description": "An informal, welcoming conversation over a cuppa where adults can share menopause experiences, ask questions and connect with others.",
-      "venueName": "The Nook Aberdeen",
-      "minimumPrice": 0.0,
-      "maximumPrice": 0.0,
-      "activityLink": "https://www.eventbrite.co.uk/e/menopause-cafe-aberdeen-nook-tickets-2002048415705?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [],
-      "ageSuitability": "adultsOnly",
-      "categories": [
-        7,
-        9
-      ],
-      "tags": [
-        "wellness",
-        "social",
-        "support",
-        "community",
-        "menopause",
-        "adult",
-        "free"
-      ],
-      "timeOptions": [
-        {
-          "id": "menopause-cafe-161226-1030",
-          "date": "2026-12-16",
-          "startTime": "10:30",
-          "durationMinutes": 90
-        }
-      ],
-      "recurrenceRules": [
-        {
-          "frequency": "monthly",
-          "weekdays": [
-            "wednesday"
-          ],
-          "startDate": "2026-10-21",
-          "endDate": "2026-12-16",
-          "startTime": "10:30",
-          "durationMinutes": 90,
-          "weekOfMonth": 3
-        }
-      ]
     },
     {
       "id": "castle_by_candlelight_christmas_tour",
@@ -2047,136 +2000,6 @@
           "endDate": null,
           "startTime": "17:30",
           "durationMinutes": 60
-        }
-      ]
-    },
-    {
-      "id": "hilton_mini_performing_arts",
-      "activityId": "hilton_mini_performing_arts",
-      "activityName": "Hilton Mini Performing Arts",
-      "description": "A children's performing-arts class combining 30 minutes each of singing, dancing and acting.",
-      "venueName": "Hilton Community Centre, Hilton Road, Aberdeen, AB24 4HS",
-      "minimumPrice": 80.0,
-      "maximumPrice": 80.0,
-      "activityLink": "https://kidsconnect.uk/activities/hilton-mini-performing-arts-munelle-29637",
-      "bookingRequired": null,
-      "requirements": [
-        "Ages 3-6",
-        "£80 per month",
-        "Book/enrol through Munelle"
-      ],
-      "ageSuitability": "children",
-      "categories": [
-        0,
-        6
-      ],
-      "tags": [
-        "children",
-        "performing-arts",
-        "singing",
-        "dance",
-        "acting",
-        "weekly",
-        "indoor"
-      ],
-      "timeOptions": [],
-      "recurrenceRules": [
-        {
-          "frequency": "weekly",
-          "weekdays": [
-            "wednesday"
-          ],
-          "startDate": "2026-11-04",
-          "endDate": "2026-12-16",
-          "startTime": "16:00",
-          "durationMinutes": 90
-        }
-      ]
-    },
-    {
-      "id": "hilton_dance_core",
-      "activityId": "hilton_dance_core",
-      "activityName": "Dance Core",
-      "description": "A children's dance class combining ballet, tap and jazz in one 90-minute session.",
-      "venueName": "Hilton Community Centre, Hilton Road, Aberdeen, AB24 4HS",
-      "minimumPrice": 80.0,
-      "maximumPrice": 80.0,
-      "activityLink": "https://kidsconnect.uk/activities/dance-core-munelle-171337",
-      "bookingRequired": null,
-      "requirements": [
-        "Ages 5-15",
-        "£80 per month",
-        "Enrol through Munelle"
-      ],
-      "ageSuitability": "children",
-      "categories": [
-        0,
-        1
-      ],
-      "tags": [
-        "children",
-        "dance",
-        "ballet",
-        "tap",
-        "jazz",
-        "weekly",
-        "indoor"
-      ],
-      "timeOptions": [],
-      "recurrenceRules": [
-        {
-          "frequency": "weekly",
-          "weekdays": [
-            "wednesday"
-          ],
-          "startDate": "2026-11-04",
-          "endDate": "2026-12-16",
-          "startTime": "17:45",
-          "durationMinutes": 90
-        }
-      ]
-    },
-    {
-      "id": "hilton_advanced_performing_arts",
-      "activityId": "hilton_advanced_performing_arts",
-      "activityName": "Hilton Advanced Performing Arts",
-      "description": "A performing-arts class for older children and teenagers combining singing, dancing and acting.",
-      "venueName": "Hilton Community Centre, Hilton Road, Aberdeen, AB24 4HS",
-      "minimumPrice": 80.0,
-      "maximumPrice": 80.0,
-      "activityLink": "https://kidsconnect.uk/activities/hilton-advanced-performing-arts-munelle-139074",
-      "bookingRequired": null,
-      "requirements": [
-        "Ages 11-17",
-        "£80 per month",
-        "Enrol through Munelle"
-      ],
-      "ageSuitability": "children",
-      "categories": [
-        0,
-        6
-      ],
-      "tags": [
-        "children",
-        "teenagers",
-        "performing-arts",
-        "singing",
-        "dance",
-        "acting",
-        "weekly",
-        "indoor"
-      ],
-      "timeOptions": [],
-      "recurrenceRules": [
-        {
-          "frequency": "weekly",
-          "weekdays": [
-            "wednesday"
-          ],
-          "startDate": "2026-11-04",
-          "endDate": "2026-12-16",
-          "startTime": "19:00",
-          "durationMinutes": 90
         }
       ]
     },
@@ -8022,39 +7845,6 @@
           "durationMinutes": 90
         }
       ]
-    },
-    {
-      "id": "rscds_nice_easy_christmas",
-      "activityId": "rscds_nice_easy_christmas",
-      "activityName": "Christmas Beginners and Nice & Easy Dance",
-      "description": "An approachable dance evening with guided dances.",
-      "venueName": "Springfield Church Hall, Aberdeen",
-      "minimumPrice": null,
-      "maximumPrice": null,
-      "activityLink": "https://www.aberdeenrscds.co.uk/events",
-      "bookingRequired": false,
-      "requirements": [
-        "Tickets at the door; bring a mug"
-      ],
-      "ageSuitability": "allAges",
-      "categories": [
-        0,
-        1
-      ],
-      "tags": [
-        "dance",
-        "social",
-        "scottish-country-dancing"
-      ],
-      "timeOptions": [
-        {
-          "id": "rscds_nice_easy_christmas-20261216-1930",
-          "date": "2026-12-16",
-          "startTime": "19:30",
-          "durationMinutes": 90
-        }
-      ],
-      "recurrenceRules": []
     },
     {
       "id": "rscds_spring_dance",
