@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T10:45:33Z",
+  "updatedAt": "2026-12-20T10:49:44Z",
   "activities": [
     {
       "id": "festive_afternoon_tea_castle_fraser",
@@ -30,18 +30,6 @@
         "major-holiday"
       ],
       "timeOptions": [
-        {
-          "id": "festive-tea-191226-1400",
-          "date": "2026-12-19",
-          "startTime": "14:00",
-          "durationMinutes": 60
-        },
-        {
-          "id": "festive-tea-191226-1500",
-          "date": "2026-12-19",
-          "startTime": "15:00",
-          "durationMinutes": 60
-        },
         {
           "id": "festive-tea-201226-1400",
           "date": "2026-12-20",
@@ -84,18 +72,6 @@
       ],
       "timeOptions": [
         {
-          "id": "candlelight-tour-191226-1730",
-          "date": "2026-12-19",
-          "startTime": "17:30",
-          "durationMinutes": 90
-        },
-        {
-          "id": "candlelight-tour-191226-1830",
-          "date": "2026-12-19",
-          "startTime": "18:30",
-          "durationMinutes": 90
-        },
-        {
           "id": "candlelight-tour-201226-1730",
           "date": "2026-12-20",
           "startTime": "17:30",
@@ -106,40 +82,6 @@
           "date": "2026-12-20",
           "startTime": "18:30",
           "durationMinutes": 90
-        }
-      ],
-      "recurrenceRules": []
-    },
-    {
-      "id": "meet_santa_mackies",
-      "activityId": "meet_santa_mackies",
-      "activityName": "Meet Santa @ Mackie's 19.2",
-      "description": "Meet Santa, receive a present, create your own festive ice-cream sundae and enjoy Christmas colouring activities at Mackie's 19.2.",
-      "venueName": "Mackie's 19.2, Aberdeen",
-      "minimumPrice": 3.96,
-      "maximumPrice": 16.96,
-      "activityLink": "https://www.eventbrite.co.uk/e/meet-santa-mackies-192-tickets-1983868099891?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [],
-      "ageSuitability": "allAges",
-      "categories": [
-        10
-      ],
-      "tags": [
-        "family-friendly",
-        "children",
-        "all-ages",
-        "seasonal",
-        "christmas",
-        "major-holiday",
-        "santa"
-      ],
-      "timeOptions": [
-        {
-          "id": "meet-santa-191226-1100",
-          "date": "2026-12-19",
-          "startTime": "11:00",
-          "durationMinutes": 60
         }
       ],
       "recurrenceRules": []
@@ -169,12 +111,6 @@
         "santa"
       ],
       "timeOptions": [
-        {
-          "id": "father-christmas-castle-fraser-191226-multiple",
-          "date": "2026-12-19",
-          "startTime": "Multiple",
-          "durationMinutes": 30
-        },
         {
           "id": "father-christmas-castle-fraser-201226-multiple",
           "date": "2026-12-20",
@@ -247,12 +183,6 @@
         "santa"
       ],
       "timeOptions": [
-        {
-          "id": "visit-santa-drum-castle-191226-multiple",
-          "date": "2026-12-19",
-          "startTime": "Multiple",
-          "durationMinutes": 20
-        },
         {
           "id": "visit-santa-drum-castle-201226-multiple",
           "date": "2026-12-20",
@@ -6692,45 +6622,6 @@
       "recurrenceRules": []
     },
     {
-      "id": "festive_gallery_popups",
-      "activityId": "festive_gallery_popups",
-      "activityName": "Festive Pop-ups",
-      "description": "Seasonal songs performed by a different local choir each Saturday.",
-      "venueName": "Cowdray Hall",
-      "minimumPrice": null,
-      "maximumPrice": null,
-      "activityLink": "https://sites.aberdeencity.gov.uk/AAGM/whats-aberdeen-art-galleries-and-museums/festive-pop-ups",
-      "bookingRequired": null,
-      "requirements": [
-        "Pay what you can"
-      ],
-      "ageSuitability": "allAges",
-      "categories": [
-        0,
-        3
-      ],
-      "tags": [
-        "music",
-        "christmas",
-        "community"
-      ],
-      "timeOptions": [
-        {
-          "id": "festive-gallery-popups-20261219-1230",
-          "date": "2026-12-19",
-          "startTime": "12:30",
-          "durationMinutes": 30
-        },
-        {
-          "id": "festive-gallery-popups-20261219-1430",
-          "date": "2026-12-19",
-          "startTime": "14:30",
-          "durationMinutes": 30
-        }
-      ],
-      "recurrenceRules": []
-    },
-    {
       "id": "fort_of_bulls_talk",
       "activityId": "fort_of_bulls_talk",
       "activityName": "The Fort of the Bulls - Professor Gordon Noble",
@@ -6783,12 +6674,6 @@
         "christmas"
       ],
       "timeOptions": [
-        {
-          "id": "curated-square-market-20261219-1100",
-          "date": "2026-12-19",
-          "startTime": "11:00",
-          "durationMinutes": 480
-        },
         {
           "id": "curated-square-market-20261220-1100",
           "date": "2026-12-20",
@@ -7595,12 +7480,6 @@
         "family-friendly"
       ],
       "timeOptions": [
-        {
-          "id": "asc_science_santa-20261219-multiple",
-          "date": "2026-12-19",
-          "startTime": "Multiple",
-          "durationMinutes": null
-        },
         {
           "id": "asc_science_santa-20261220-multiple",
           "date": "2026-12-20",
