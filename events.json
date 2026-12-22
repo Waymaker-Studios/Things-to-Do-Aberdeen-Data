@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T12:57:37Z",
+  "updatedAt": "2026-12-22T12:41:11Z",
   "activities": [
     {
       "id": "visit_santa_drum_castle",
@@ -6479,12 +6479,6 @@
       ],
       "timeOptions": [
         {
-          "id": "curated-square-market-20261221-1200",
-          "date": "2026-12-21",
-          "startTime": "12:00",
-          "durationMinutes": 420
-        },
-        {
           "id": "curated-square-market-20261222-1200",
           "date": "2026-12-22",
           "startTime": "12:00",
@@ -7220,40 +7214,6 @@
           "durationMinutes": 120
         }
       ]
-    },
-    {
-      "id": "asc_holiday_hangout",
-      "activityId": "asc_holiday_hangout",
-      "activityName": "Holiday Hangout",
-      "description": "Hands-on science and engineering holiday activities.",
-      "venueName": "Aberdeen Science Centre",
-      "minimumPrice": 20,
-      "maximumPrice": 20,
-      "activityLink": "https://www.aberdeensciencecentre.org/events/holiday-hangout",
-      "bookingRequired": true,
-      "requirements": [
-        "Ages 6–12"
-      ],
-      "ageSuitability": "children",
-      "categories": [
-        8,
-        10
-      ],
-      "tags": [
-        "science",
-        "children",
-        "holiday",
-        "stem"
-      ],
-      "timeOptions": [
-        {
-          "id": "asc_holiday_hangout-20261221-0930",
-          "date": "2026-12-21",
-          "startTime": "09:30",
-          "durationMinutes": 270
-        }
-      ],
-      "recurrenceRules": []
     },
     {
       "id": "asc_space_club",
