@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T12:41:11Z",
+  "updatedAt": "2026-12-23T12:17:52Z",
   "activities": [
     {
       "id": "visit_santa_drum_castle",
@@ -5803,66 +5803,6 @@
       "recurrenceRules": []
     },
     {
-      "id": "kincorth_advanced_demo_scottish_dance",
-      "activityId": "kincorth_advanced_demo_scottish_dance",
-      "activityName": "Very Advanced / Demo Scottish Country Dancing",
-      "description": "An advanced Scottish country-dancing class for experienced dancers and demonstration work.",
-      "venueName": "Kincorth Community Centre, Provost Watt Drive, Kincorth, Aberdeen, AB12 5NA",
-      "minimumPrice": null,
-      "maximumPrice": null,
-      "activityLink": "https://www.aberdeenrscds.co.uk/classes",
-      "bookingRequired": null,
-      "requirements": [
-        "Runs on the 2nd and 4th Tuesday",
-        "Advanced level",
-        "Check RSCDS Aberdeen for term dates"
-      ],
-      "ageSuitability": "allAges",
-      "categories": [
-        0,
-        1
-      ],
-      "tags": [
-        "scottish-country-dancing",
-        "dance",
-        "advanced",
-        "social",
-        "indoor"
-      ],
-      "timeOptions": [
-        {
-          "id": "kincorth-advanced-demo-scottish-dance-221226-2000",
-          "date": "2026-12-22",
-          "startTime": "20:00",
-          "durationMinutes": 90
-        }
-      ],
-      "recurrenceRules": [
-        {
-          "frequency": "monthly",
-          "weekdays": [
-            "tuesday"
-          ],
-          "startDate": "2026-11-10",
-          "endDate": "2026-12-22",
-          "startTime": "20:00",
-          "durationMinutes": 90,
-          "weekOfMonth": 2
-        },
-        {
-          "frequency": "monthly",
-          "weekdays": [
-            "tuesday"
-          ],
-          "startDate": "2026-11-24",
-          "endDate": "2026-12-22",
-          "startTime": "20:00",
-          "durationMinutes": 90,
-          "weekOfMonth": 4
-        }
-      ]
-    },
-    {
       "id": "create_sports_challenge",
       "activityId": "create_sports_challenge",
       "activityName": "Sports Challenge and Games - Create Aberdeen",
@@ -6478,12 +6418,6 @@
         "christmas"
       ],
       "timeOptions": [
-        {
-          "id": "curated-square-market-20261222-1200",
-          "date": "2026-12-22",
-          "startTime": "12:00",
-          "durationMinutes": 420
-        },
         {
           "id": "curated-square-market-20261223-1200",
           "date": "2026-12-23",
