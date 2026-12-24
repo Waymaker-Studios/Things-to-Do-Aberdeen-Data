@@ -1,43 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T12:17:52Z",
+  "updatedAt": "2026-12-24T12:26:50Z",
   "activities": [
-    {
-      "id": "visit_santa_drum_castle",
-      "activityId": "visit_santa_drum_castle",
-      "activityName": "Visit Santa",
-      "description": "A festive Santa visit at Drum Castle, giving children the chance to meet Santa and enjoy the castle's Christmas atmosphere.",
-      "venueName": "Drum Castle, Garden & Estate",
-      "minimumPrice": 16.48,
-      "maximumPrice": 16.48,
-      "activityLink": "https://www.eventbrite.co.uk/e/event-visit-santa-tickets-1997847920912?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [
-        "All children must be accompanied by an adult"
-      ],
-      "ageSuitability": "allAges",
-      "categories": [
-        10
-      ],
-      "tags": [
-        "family-friendly",
-        "children",
-        "all-ages",
-        "seasonal",
-        "christmas",
-        "major-holiday",
-        "santa"
-      ],
-      "timeOptions": [
-        {
-          "id": "visit-santa-drum-castle-231226-multiple",
-          "date": "2026-12-23",
-          "startTime": "Multiple",
-          "durationMinutes": 20
-        }
-      ],
-      "recurrenceRules": []
-    },
     {
       "id": "visit_santa_drum_castle_christmas_eve",
       "activityId": "visit_santa_drum_castle_christmas_eve",
@@ -6397,37 +6361,6 @@
       "recurrenceRules": []
     },
     {
-      "id": "curated_square_market",
-      "activityId": "curated_square_market",
-      "activityName": "Curated in the Square",
-      "description": "Browse local makers’ gifts, crafts and seasonal produce.",
-      "venueName": "Marischal Square, Aberdeen",
-      "minimumPrice": null,
-      "maximumPrice": null,
-      "activityLink": "https://www.charliehouse.org.uk/events/curated-in-the-square",
-      "bookingRequired": null,
-      "requirements": [],
-      "ageSuitability": "allAges",
-      "categories": [
-        9,
-        10
-      ],
-      "tags": [
-        "market",
-        "craft",
-        "christmas"
-      ],
-      "timeOptions": [
-        {
-          "id": "curated-square-market-20261223-1200",
-          "date": "2026-12-23",
-          "startTime": "12:00",
-          "durationMinutes": 420
-        }
-      ],
-      "recurrenceRules": []
-    },
-    {
       "id": "allstars_abba",
       "activityId": "allstars_abba",
       "activityName": "ALLSTARS: The Music of ABBA",
@@ -7148,39 +7081,6 @@
           "durationMinutes": 120
         }
       ]
-    },
-    {
-      "id": "asc_space_club",
-      "activityId": "asc_space_club",
-      "activityName": "Space Club",
-      "description": "Practical space science activities for young learners.",
-      "venueName": "Aberdeen Science Centre",
-      "minimumPrice": 10,
-      "maximumPrice": 10,
-      "activityLink": "https://www.aberdeensciencecentre.org/events/space-workshop",
-      "bookingRequired": true,
-      "requirements": [
-        "Ages 7–12; confirm session availability; advertised start date only entered"
-      ],
-      "ageSuitability": "children",
-      "categories": [
-        8,
-        10
-      ],
-      "tags": [
-        "science",
-        "space",
-        "children"
-      ],
-      "timeOptions": [
-        {
-          "id": "asc_space_club-20261223-1000",
-          "date": "2026-12-23",
-          "startTime": "10:00",
-          "durationMinutes": 180
-        }
-      ],
-      "recurrenceRules": []
     },
     {
       "id": "asc_wee_wonderers",
