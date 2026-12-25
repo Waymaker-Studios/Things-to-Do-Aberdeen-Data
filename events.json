@@ -1,43 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T12:26:50Z",
+  "updatedAt": "2026-12-25T12:12:38Z",
   "activities": [
-    {
-      "id": "visit_santa_drum_castle_christmas_eve",
-      "activityId": "visit_santa_drum_castle_christmas_eve",
-      "activityName": "Visit Santa Drum Castle - The Christmas Eve Experience",
-      "description": "A special Christmas Eve visit with Santa at Drum Castle, including festive treats, a personal meeting, letter writing, photographs and a gift.",
-      "venueName": "Drum Castle",
-      "minimumPrice": 32.35,
-      "maximumPrice": 32.35,
-      "activityLink": "https://www.eventbrite.co.uk/e/event-visit-santa-drum-castle-the-christmas-eve-experience-tickets-1997848909870?aff=ebdssbdestsearch",
-      "bookingRequired": null,
-      "requirements": [
-        "All children must be accompanied by an adult"
-      ],
-      "ageSuitability": "allAges",
-      "categories": [
-        10
-      ],
-      "tags": [
-        "family-friendly",
-        "children",
-        "all-ages",
-        "seasonal",
-        "christmas",
-        "major-holiday",
-        "santa"
-      ],
-      "timeOptions": [
-        {
-          "id": "visit-santa-drum-castle-christmas-eve-241226-multiple",
-          "date": "2026-12-24",
-          "startTime": "Multiple",
-          "durationMinutes": 15
-        }
-      ],
-      "recurrenceRules": []
-    },
     {
       "id": "hogmanay_family_hoolie",
       "activityId": "hogmanay_family_hoolie",
